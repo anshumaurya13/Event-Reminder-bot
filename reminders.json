@@ -1,0 +1,462 @@
+[
+  {
+    "id": "r_1758133415160",
+    "text": "for project  ready",
+    "datetimeISO": "2025-09-17T18:25:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "8400125769"
+    }
+  },
+  {
+    "id": "r_1758133551920",
+    "text": "for project  ready",
+    "datetimeISO": "2025-09-17T18:27:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "918400125769"
+    }
+  },
+  {
+    "id": "r_1758213894480",
+    "text": "anshu",
+    "datetimeISO": "2025-09-18T16:46:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "+919555726591"
+    }
+  },
+  {
+    "id": "r_1758213938551",
+    "text": "anshu",
+    "datetimeISO": "2025-09-19T04:50:00.000Z",
+    "preAlert": "10",
+    "target": {
+      "type": "number",
+      "value": "+919555726591"
+    }
+  },
+  {
+    "id": "demo_1758213939914",
+    "text": "Demo Reminder Triggered!",
+    "datetimeISO": "2025-09-18T16:47:39.914Z",
+    "preAlert": "none",
+    "target": {
+      "type": "me",
+      "value": ""
+    }
+  },
+  {
+    "id": "r_1758214428299",
+    "text": "anshu",
+    "datetimeISO": "2025-09-18T16:55:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "+919555726591"
+    }
+  },
+  {
+    "id": "r_1758214537029",
+    "text": "anshu",
+    "datetimeISO": "2025-09-18T16:55:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "+918400125769"
+    }
+  },
+  {
+    "id": "r_1758214542293",
+    "text": "anshu",
+    "datetimeISO": "2025-09-18T16:57:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "+918400125769"
+    }
+  },
+  {
+    "id": "r_1758214561734",
+    "text": "anshu",
+    "datetimeISO": "2025-09-18T16:57:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "+917700806191"
+    }
+  },
+  {
+    "id": "r_1758214568653",
+    "text": "anshu",
+    "datetimeISO": "2025-09-18T16:57:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "me",
+      "value": ""
+    }
+  },
+  {
+    "id": "r_1758214622157",
+    "text": "anshu",
+    "datetimeISO": "2025-09-18T16:58:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "+919555726591"
+    }
+  },
+  {
+    "id": "r_1758215410742",
+    "text": "anshu",
+    "datetimeISO": "2025-09-18T17:12:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "Lutera"
+    }
+  },
+  {
+    "id": "r_1758216704145",
+    "text": "anshu",
+    "datetimeISO": "2025-09-18T17:33:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "https://chat.whatsapp.com/IZPDYnttbOlBAMBhnVdZi1?mode=ems_copy_c"
+    }
+  },
+  {
+    "id": "r_1758216717263",
+    "text": "anshu",
+    "datetimeISO": "2025-09-18T17:33:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "IZPDYnttbOlBAMBhnVdZi1"
+    }
+  },
+  {
+    "id": "r_1758216865509",
+    "text": "anshu",
+    "datetimeISO": "2025-09-18T17:35:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "+918400125769"
+    }
+  },
+  {
+    "id": "r_1758216883044",
+    "text": "anshu",
+    "datetimeISO": "2025-09-18T17:36:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "+918400125769"
+    }
+  },
+  {
+    "id": "r_1758216992715",
+    "text": "anshu",
+    "datetimeISO": "2025-09-18T17:38:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "120363403639352815@g.us"
+    }
+  },
+  {
+    "id": "r_1758217364929",
+    "text": "anshu",
+    "datetimeISO": "2025-09-18T17:44:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "120363403639352815@g.us +120363337488422935@g.us"
+    }
+  },
+  {
+    "id": "r_1758217484605",
+    "text": "p c h",
+    "datetimeISO": "2025-09-18T17:46:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "120363337488422935@g.us"
+    }
+  },
+  {
+    "id": "r_1758217629087",
+    "text": "p c h",
+    "datetimeISO": "2025-09-18T17:48:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "120363337488422935@g.us,120363403639352815@g.us"
+    }
+  },
+  {
+    "id": "r_1758217749948",
+    "text": "p c h",
+    "datetimeISO": "2025-09-18T17:51:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "120363337488422935@g.us , 120363403639352815@g.us"
+    }
+  },
+  {
+    "id": "r_1758217885415",
+    "text": "p c h",
+    "datetimeISO": "2025-09-18T17:52:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "120363337488422935@g.us"
+    }
+  },
+  {
+    "id": "r_1758218618098",
+    "text": "kal batayenge",
+    "datetimeISO": "2025-09-18T18:05:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "me",
+      "value": "120363337488422935@g.us"
+    }
+  },
+  {
+    "id": "r_1758218762970",
+    "text": "kal batayenge",
+    "datetimeISO": "2025-09-18T18:06:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "120363337488422935@g.us"
+    }
+  },
+  {
+    "id": "r_1758218768654",
+    "text": "kal batayenge",
+    "datetimeISO": "2025-09-18T18:07:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "120363337488422935@g.us"
+    }
+  },
+  {
+    "id": "r_1758272392925",
+    "text": "nitra hackgenitra",
+    "datetimeISO": "2025-09-19T09:01:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "8400125769"
+    }
+  },
+  {
+    "id": "r_1758272405300",
+    "text": "nitra hackgenitra",
+    "datetimeISO": "2025-09-19T09:01:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "918400125769"
+    }
+  },
+  {
+    "id": "r_1758272418855",
+    "text": "nitra hackgenitra",
+    "datetimeISO": "2025-09-19T09:01:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "917700806191"
+    }
+  },
+  {
+    "id": "r_1758272514867",
+    "text": "nitra hackgenitra",
+    "datetimeISO": "2025-09-19T09:03:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "+917700806191"
+    }
+  },
+  {
+    "id": "r_1758272526129",
+    "text": "nitra hackgenitra",
+    "datetimeISO": "2025-09-19T09:03:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "+918400125769"
+    }
+  },
+  {
+    "id": "r_1758273356216",
+    "text": "nitra hackgenitra",
+    "datetimeISO": "2025-09-19T09:16:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "918400125769"
+    }
+  },
+  {
+    "id": "r_1758274001955",
+    "text": "nitra hackgenitra",
+    "datetimeISO": "2025-09-19T09:27:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "918400125769"
+    }
+  },
+  {
+    "id": "r_1758274009699",
+    "text": "nitra hackgenitra",
+    "datetimeISO": "2025-09-19T09:27:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "918400125769"
+    }
+  },
+  {
+    "id": "r_1758274118977",
+    "text": "nitra hackgenitra",
+    "datetimeISO": "2025-09-19T09:29:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "120363403639352815@g.us"
+    }
+  },
+  {
+    "id": "r_1758277091409",
+    "text": "nitra hackgenitra",
+    "datetimeISO": "2025-09-19T10:19:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "917292047050"
+    }
+  },
+  {
+    "id": "r_1758344562533",
+    "text": "code breaker",
+    "datetimeISO": "2025-09-20T05:04:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "918400125769"
+    }
+  },
+  {
+    "id": "r_1758344672749",
+    "text": "code breaker",
+    "datetimeISO": "2025-09-20T05:04:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "120363403639352815@g.us"
+    }
+  },
+  {
+    "id": "r_1758344714731",
+    "text": "code breaker",
+    "datetimeISO": "2025-09-20T05:06:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "group",
+      "value": "120363403639352815@g.us"
+    }
+  },
+  {
+    "id": "r_1758349022224",
+    "text": "team:- code breaker",
+    "datetimeISO": "2025-09-20T06:19:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "919555726591"
+    }
+  },
+  {
+    "id": "r_1758350793915",
+    "text": "team:- code breaker",
+    "datetimeISO": "2025-09-20T06:45:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "918400125769"
+    }
+  },
+  {
+    "id": "r_1758351867177",
+    "text": "Bot testing send by code breaker",
+    "datetimeISO": "2025-09-20T07:05:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "918400125769"
+    }
+  },
+  {
+    "id": "r_1758353219184",
+    "text": "Bot testing send by code breaker",
+    "datetimeISO": "2025-09-20T07:28:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "917007943478"
+    }
+  },
+  {
+    "id": "r_1758354087481",
+    "text": "Bot testing send by code breaker",
+    "datetimeISO": "2025-09-20T07:43:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "918400125769"
+    }
+  },
+  {
+    "id": "r_1758354251003",
+    "text": "Bot testing send by code breaker",
+    "datetimeISO": "2025-09-20T07:45:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "918400125769"
+    }
+  },
+  {
+    "id": "r_1758354447946",
+    "text": "Bot testing send by code breaker",
+    "datetimeISO": "2025-09-20T07:48:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "918400125769"
+    }
+  },
+  {
+    "id": "r_1758354577527",
+    "text": "Bot testing send by code breaker",
+    "datetimeISO": "2025-09-20T07:50:00.000Z",
+    "preAlert": "none",
+    "target": {
+      "type": "number",
+      "value": "918400125769"
+    }
+  }
+]

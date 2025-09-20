@@ -1,0 +1,10 @@
+1) Install Node & NPM (LTS recommended).
+2) In project folder run:
+   npm install
+   npm start
+
+3) Click "Start Bot" button in GUI. First run will show QR log (and terminal shows ASCII QR).
+4) On phone: WhatsApp → Linked Devices → Link a Device → scan QR.
+5) GUI will show "Ready". Now set reminders using form (choose 'Send To' option).
+6) For personal reminders, prefer creating a private group or use a second number.
+7) Use Reset Session to remove saved session if needed.

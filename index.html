@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>WhatsApp Reminder Bot</title>
+  <style>
+    body { font-family: "Segoe UI", Tahoma, Arial; margin: 18px; background:#f7f9fc; color:#222; }
+    h1 { margin-bottom: 6px; }
+    .card { background:white; padding:14px; border-radius:8px; box-shadow:0 6px 20px rgba(0,0,0,0.05); margin-bottom:12px; }
+    label { font-weight:600; font-size:13px; display:block; margin-top:8px; }
+    input, select { width:100%; padding:8px; margin-top:6px; border:1px solid #ddd; border-radius:6px; }
+    button { padding:10px 14px; border-radius:8px; border:none; cursor:pointer; font-weight:700; }
+    .btn-primary { background:#2ecc71; color:white; margin-right:8px; }
+    .btn-demo { background:#3498db; color:white; }
+    .btn-danger { background:#e74c3c; color:white; }
+    #remindersList { max-height:160px; overflow:auto; margin-top:8px; }
+    .rem-row { display:flex; justify-content:space-between; gap:10px; padding:8px; border-bottom:1px solid #f0f0f0; align-items:center; }
+    .small { font-size:12px; color:#666; }
+    #logs { background:#111827; color:#fff; padding:10px; height:160px; overflow:auto; border-radius:6px; font-family:monospace; font-size:12px; margin-top:10px; }
+    .controls { display:flex; gap:8px; margin-top:8px; align-items:center; }
+    .note { font-size:12px; color:#555; margin-top:8px; }
+    .target-row { display:flex; gap:8px; }
+    .target-row input { flex:1; }
+  </style>
+</head>
+<body>
+  <h1>📅 WhatsApp Event Reminder Bot</h1>
+
+  <div class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <div><strong>Bot Status:</strong> <span id="botStatus" class="small">Not started</span></div>
+      <div>
+        <button id="startBot" class="btn-primary">Start Bot</button>
+        <button id="resetSession" class="btn-danger">Reset Session</button>
+      </div>
+    </div>
+
+    <hr style="margin:10px 0;" />
+
+    <label>Event Description</label>
+    <input id="eventText" placeholder="Enter event (e.g. Project Presentation)" />
+
+    <div style="display:flex; gap:8px; margin-top:6px;">
+      <div style="flex:1">
+        <label>Date</label>
+        <input id="eventDate" type="date"/>
+      </div>
+      <div style="width:160px">
+        <label>Time</label>
+        <input id="eventTime" type="time"/>
+      </div>
+    </div>
+
+    <label>Pre-alert</label>
+    <select id="preAlert">
+      <option value="none">None</option>
+      <option value="5">5 minutes before</option>
+      <option value="10">10 minutes before</option>
+      <option value="both">Both (10 & 5)</option>
+    </select>
+
+    <label style="margin-top:8px">Send To</label>
+    <div class="target-row">
+      <select id="targetType" style="width:140px">
+        <option value="me">Myself (may be restricted)</option>
+        <option value="number">Phone number</option>
+        <option value="group">Group name/ID</option>
+      </select>
+      <input id="targetValue" placeholder="If number: 9198XXXXXXXX (or group name/ID)"/>
+    </div>
+
+    <div class="controls">
+      <button id="setReminder" class="btn-primary">Set Reminder</button>
+      <button id="demoReminder" class="btn-demo">Quick Demo (2 min)</button>
+    </div>
+
+    <div class="note">
+      Tip: If sending to yourself doesn't work, create a private group with you + a second number and use group name/ID.
+    </div>
+  </div>
+
+  <div class="card">
+    <strong>Scheduled Reminders</strong>
+    <div id="remindersList"></div>
+  </div>
+
+  <div class="card">
+    <strong>Logs</strong>
+    <div id="logs">Logs will appear here...</div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
